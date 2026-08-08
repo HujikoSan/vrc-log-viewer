@@ -1,0 +1,3 @@
+# Copy this file to config/me.txt. The copied file is ignored by Git.
+# Replace the synthetic value with your own VRChat user ID only on your machine.
+apiId: usr_00000000-0000-0000-0000-000000000000

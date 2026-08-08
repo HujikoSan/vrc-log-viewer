@@ -1,0 +1,52 @@
+# Local VRChat data and generated output
+/archive/
+/data/
+/output/
+/temp*/
+/config/*
+!/config/me.example.txt
+/samples/generated/
+
+# Data formats that can contain personal activity
+*.db
+*.log
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.db-*
+*-journal
+*.zip
+*.csv
+*.png
+output_log_*.txt
+
+# Explicitly tracked, fictional fixtures
+!/samples/archive/sample_logs.zip
+!/samples/raw_logs/output_log_sample.txt
+!/docs/vrc-log-viewer.png
+
+# Python
+/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+/.pytest_cache/
+/.mypy_cache/
+/.ruff_cache/
+/build/
+/dist/
+
+# Local configuration and editors
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+*.suo
+*.user
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,8 @@
+# Synthetic fixture only. All names and IDs below are fictional examples.
+2000.01.01 12:00:00 Log        -  [Behaviour] Entering Room: Synthetic Sample World
+2000.01.01 12:00:01 Log        -  [Behaviour] Joining wrld_00000000-0000-0000-0000-000000000000:00000~friends(usr_example_local)~region(test)
+2000.01.01 12:00:02 Log        -  [Behaviour] OnPlayerJoined Sample Local (usr_example_local)
+2000.01.01 12:00:05 Log        -  [Behaviour] OnPlayerJoined Sample Visitor (usr_example_visitor)
+2000.01.01 12:10:00 Log        -  [Behaviour] OnPlayerLeft Sample Visitor (usr_example_visitor)
+2000.01.01 12:10:05 Log        -  [Behaviour] OnPlayerLeft Sample Local (usr_example_local)
+2000.01.01 12:10:06 Log        -  VRCApplication: HandleApplicationQuit
